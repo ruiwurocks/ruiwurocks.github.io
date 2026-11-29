@@ -7,7 +7,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-news: false
+news: true
 selected_papers: true
 social: true
 ---

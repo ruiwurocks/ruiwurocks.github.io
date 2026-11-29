@@ -87,7 +87,7 @@ kaggle_id: # your kaggle id
 keybase_username: # your keybase user name
 lastfm_id: # your lastfm id
 lattes_id: # your ID on Lattes (Brazilian Lattes CV)
-linkedin_username: # your LinkedIn user name
+linkedin_username: rui-wu-720b54108
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 medium_username: # your Medium username
 orcid_id: 0000-0002-1382-2084 # your ORCID ID
@@ -220,10 +220,9 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - NEWS_MAINTENANCE.md
   - _posts/
-  - _news/
   - _pages/blog.md
-  - _pages/news.md
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md

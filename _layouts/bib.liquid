@@ -26,20 +26,22 @@
         {% endif %}
       {% endif %}
       {% if entry.preview %}
+        {% assign cover_alt = entry.journal | append: ' — journal cover (representative)' %}
         {% if entry.preview contains '://' %}
-          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
+          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}" alt="{{ cover_alt | escape }}" loading="lazy">
         {% else %}
           {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
           {%
             include figure.liquid
-            loading="eager"
+            loading="lazy"
             path=entry_path
             sizes = "200px"
             class="preview z-depth-1 rounded"
-            zoomable=true
-            alt=entry.preview
+            zoomable=false
+            alt=cover_alt
           %}
         {% endif %}
+        <span class="journal-cover-label">Journal cover</span>
       {% endif %}
     </div>
   {% endif %}

@@ -11,6 +11,8 @@ nav_order: 2
 
 ## Selected peer-reviewed publications
 
+Thumbnails show representative journal covers; they do not indicate cover-featured articles.
+
 <div class="publications">
 {% bibliography %}
 </div>
