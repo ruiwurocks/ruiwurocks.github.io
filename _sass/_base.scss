@@ -657,6 +657,39 @@ footer.sticky-bottom {
 
 // Publications
 
+.linkedin-post-text {
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+}
+
+.news-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+
+  figure { margin: 0; }
+  figure:first-child { grid-column: 1 / -1; }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+    border-radius: 4px;
+  }
+
+  &.news-link-preview {
+    display: block;
+    max-width: 180px;
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+  }
+}
+
 .publications {
   margin-top: 2rem;
 
