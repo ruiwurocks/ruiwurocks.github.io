@@ -2,64 +2,27 @@
 layout: page
 title: Research
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Experimental rock physics, deformation, and fracture processes.
 nav: true
-nav_order: 2
-display_categories: [work, fun]
-horizontal: false
+nav_order: 1
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+## Water–rock interactions
 
-{% else %}
+How does moisture change the mechanical and seismic response of rocks? I combine progressive wetting experiments with mechanical and acoustic measurements to study adsorption, elastic deformation, and stiffness in intact and fractured rocks.
 
-<!-- Display projects without categories -->
+Related work includes the 2025 study on loading and adsorption and the two 2023 studies on intact granite and fracture stiffness.
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+## Rock deformation and failure
 
-  <!-- Generate cards for each project -->
+**LabCreep**, which I built during 2023–2024, provides environmental control for studying time-dependent rock deformation. **LabQuake**, which I lead, develops experimental capabilities for investigating fracturing and source processes.
 
-{% if page.horizontal %}
+My publications examine accelerated seismic release across specimen sizes and asperity stress drop during controlled three-dimensional tensile fracture propagation.
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+## Quantitative acoustic monitoring
+
+I develop and calibrate broadband acoustic sensors and study how measured waveforms constrain source properties. This work links sensor response, elastic wave propagation, and force–time reconstruction.
+
+Collaboration with ETH Zurich and the Bedretto Underground Lab extends these interests to in-situ rock fracturing and underground monitoring.
+
+[Explore publications]({{ '/publications/' | relative_url }}) · [Discuss a collaboration](mailto:rui.wu.rocks@gmail.com)

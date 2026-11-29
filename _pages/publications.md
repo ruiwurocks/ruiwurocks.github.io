@@ -2,19 +2,15 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Publications in Peer-Reviewed Journal.
+description: Selected peer-reviewed research in rock physics and mechanics.
 nav: true
-nav_order: 4
+nav_order: 2
 ---
 
-<!-- _pages/publications.md -->
+[Full publication record on Google Scholar](https://scholar.google.ch/citations?user=iouPIcQAAAAJ&hl=en)
 
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
+## Selected peer-reviewed publications
 
 <div class="publications">
-
 {% bibliography %}
-
 </div>
