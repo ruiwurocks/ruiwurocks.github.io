@@ -1,6 +1,6 @@
 <h2>Chenxi Zhao</h2>
 
-Chenxi Zhao is a research scientist at the State Key Laboratory (SKL) of Intelligent Coal Mining and Strata Control. His research focuses on numerical modelling of coupled hydro-mechanical processes in fractured rock masses, including excavation-induced deformation and damage, fracture behaviour, and underground energy storage.
+Chenxi Zhao is a research scientist at the State Key Laboratory (SKL) of Intelligent Coal Mining and Strata Control. His research focuses on numerical modelling of coupled hydro-mechanical processes in fractured rock masses and the response of acoustic emission (AE) sensors.
 
 He obtained his bachelor's degree (2015–2019) and PhD (2019–2025) in Civil Engineering from Tongji University. During his doctoral studies, he spent two years as a visiting researcher with the Engineering Geology group at ETH Zurich.
 
