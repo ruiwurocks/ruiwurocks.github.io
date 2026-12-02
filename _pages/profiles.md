@@ -23,4 +23,6 @@ profiles:
       <p>Beijing, China</p>
   - align: right
     content: about_Zhao.md
+    image: Zhao.jpg
+    image_circular: false
 ---
