@@ -663,6 +663,23 @@ footer.sticky-bottom {
   margin-bottom: 1.5rem;
 }
 
+.news-thumbnail-cell {
+  width: 180px;
+}
+
+.news-thumbnail {
+  display: block;
+  width: 160px;
+  height: 110px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+@media (max-width: 576px) {
+  .news-thumbnail-cell { width: 100px; }
+  .news-thumbnail { width: 90px; height: 70px; }
+}
+
 .news-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -17,6 +17,16 @@
         {% for item in news limit: news_limit %}
           <tr>
             <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            {% if include.thumbnails %}
+              <td class="news-thumbnail-cell">
+                {% assign thumbnail = item.news_images | first %}
+                {% if thumbnail %}
+                  <a href="{{ item.url | relative_url }}" aria-label="{{ item.title | escape }}">
+                    <img class="news-thumbnail" src="{{ thumbnail.src | relative_url }}" alt="{{ thumbnail.alt | escape }}" loading="lazy" width="160" height="110">
+                  </a>
+                {% endif %}
+              </td>
+            {% endif %}
             <td>
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
