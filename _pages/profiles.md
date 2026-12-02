@@ -16,7 +16,7 @@ profiles:
     more_info: >
       <p>Beijing, China</p>
   - align: left
-    image: Peng.jpg
+    image: Xiangyuan.jpg
     content: about_Peng.md
     image_circular: false # crops the image to make it circular
     more_info: >
