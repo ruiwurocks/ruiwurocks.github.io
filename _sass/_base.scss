@@ -734,6 +734,12 @@ footer.sticky-bottom {
     text-align: left;
   }
 
+  .author-self {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
   ol.bibliography {
     list-style: none;
     padding: 0;

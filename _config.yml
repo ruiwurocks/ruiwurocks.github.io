@@ -308,7 +308,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Wu]
-  first_name: [Rui]
+  first_name: [Rui, R., R]
 
   style: apa
   locale: en
