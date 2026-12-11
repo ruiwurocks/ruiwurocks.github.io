@@ -14,5 +14,5 @@ nav_order: 2
 Thumbnails show representative journal covers; they do not indicate cover-featured articles.
 
 <div class="publications">
-{% bibliography %}
+{% bibliography --group_by year --group_order descending %}
 </div>
