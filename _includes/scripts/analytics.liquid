@@ -1,13 +1,14 @@
-{% if site.enable_google_analytics %}
+{% assign ga_id = site.google_analytics | strip %}
+{% if jekyll.environment == 'production' and site.enable_google_analytics and ga_id != '' %}
   <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ ga_id | url_encode }}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() {
       window.dataLayer.push(arguments);
     }
     gtag('js', new Date());
-    gtag('config', '{{ site.google_analytics }}');
+    gtag('config', {{ ga_id | jsonify }}, { allow_google_signals: false, allow_ad_personalization_signals: false });
   </script>
 {% endif %}
 {% if site.enable_cronitor_analytics %}
