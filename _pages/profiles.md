@@ -10,19 +10,22 @@ profiles:
   # if you want to include more than one profile, just replicate the following block
   # and create one content file for each profile inside _pages/
   - align: right
-    image: Dong.jpg
+    image: people/Dong/Dong_2026-12-31.png
+    image_alt: Shuangyong Dong adjusting sensors on a laboratory specimen
     content: about_Dong.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Beijing, China</p>
   - align: left
-    image: Peng.jpg
+    image: people/Peng/Peng_2026-12-02.jpg
+    image_alt: Xiangyuan Peng
     content: about_Peng.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>Beijing, China</p>
   - align: right
     content: about_Zhao.md
-    image: Zhao.jpg
+    image: people/Zhao/Zhao_2026-12-02.jpg
+    image_alt: Chenxi Zhao
     image_circular: false
 ---
