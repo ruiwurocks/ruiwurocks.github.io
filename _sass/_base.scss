@@ -207,6 +207,15 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.member-profile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
 .profile.float-right {
   margin-left: 1rem;
 }

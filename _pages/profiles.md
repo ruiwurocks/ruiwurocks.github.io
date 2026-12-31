@@ -17,8 +17,8 @@ profiles:
     more_info: >
       <p>Beijing, China</p>
   - align: left
-    image: people/Peng/Peng_2026-12-02.jpg
-    image_alt: Xiangyuan Peng
+    image: people/Peng/Peng_2026-12-31.png
+    image_alt: Xiangyuan Peng adjusting a laboratory specimen in a testing machine
     content: about_Peng.md
     image_circular: false # crops the image to make it circular
     more_info: >
